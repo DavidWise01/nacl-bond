@@ -1,0 +1,11 @@
+{
+  "badge": "DLW-NACL_BOND",
+  "name": "NACL — THE IONIC BOND, BARE PHYSICS · NAC",
+  "universe": "SCIENTIFIC",
+  "moniker": "⟦NACL — THE IONIC BOND, BARE PHYSICS · NAC:nacl-bond:a7e778⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "a7e778f1b4452525ed11b9a8a9084b7690c9f3fb74c0827c2a21c70ca53e71c8",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
